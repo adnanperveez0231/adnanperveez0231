@@ -1000,7 +1000,7 @@ function viewProgress() {
       <div class="card tile"><div class="label">This week</div><div class="v">${thisWeek.length}<small>workout${thisWeek.length === 1 ? "" : "s"}</small></div></div>
       <div class="card tile"><div class="label">Streak</div><div class="v">${streak}<small>week${streak === 1 ? "" : "s"}</small></div></div>
       <div class="card tile"><div class="label">Week volume</div><div class="v">${fmtNum(toU(thisWeek.reduce((a, w) => a + volumeOf(w), 0)))}<small>${unit()}</small></div></div>
-      <div class="card tile"><div class="label">All time</div><div class="v">${S.workouts.length}<small>workouts</small></div></div>
+      <div class="card tile"><div class="label">All time</div><div class="v">${S.workouts.length}<small>workout${S.workouts.length === 1 ? "" : "s"}</small></div></div>
     </div>
 
     <div class="card chart-card" style="margin-top:12px">
